@@ -1,0 +1,115 @@
+/* ====== GLOBAL ====== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f3f5f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ====== NAVBAR ====== */
+nav {
+    background: linear-gradient(90deg, #1f2933, #111827);
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    color: #f9fafb;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* ====== CONTAINER ====== */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ====== HEADINGS ====== */
+h1, h2, h3 {
+    color: #111827;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* ====== POSTS ====== */
+.post {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.post p {
+    color: #374151;
+}
+
+/* ====== BUTTONS ====== */
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #1e40af;
+}
+
+/* ====== FORMS ====== */
+form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    margin-top: 60px;
+    padding: 20px;
+    text-align: center;
+    background: #111827;
+    color: #9ca3af;
+}
